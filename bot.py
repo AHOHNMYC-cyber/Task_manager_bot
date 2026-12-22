@@ -1,7 +1,7 @@
 from telebot import TeleBot
 import telebot
 from logic import TaskManager
-bot = TeleBot("9244419321:AAEY-Sl3OkXhD_PPIzijY1_Ta1IrSOsXzFM")
+bot = TeleBot("")
 
 task_manager = TaskManager("database.db")
 task_manager.create_table()
